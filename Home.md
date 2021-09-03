@@ -55,6 +55,7 @@
 `plt.show()`
 
 https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/Without_Removing_StopWords.png
+
 https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/After_Removing_Stopwords.png
 
 ## Question & Answers:
