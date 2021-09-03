@@ -1,5 +1,5 @@
 # ICE1
-``import urllib.request`
+`import urllib.request`
 `from bs4 import BeautifulSoup`
 `import nltk`
 `nltk.download('stopwords')`
@@ -8,7 +8,7 @@
 
 `#reading spaceex wikipedia page by using urllib`
 
-`response = urllib.request.urlopen('https://en.wikipedia.org/wiki/SpaceX')  `
+`response = urllib.request.urlopen('https://en.wikipedia.org/wiki/SpaceX')`
 `html =  response.read()`
 
 `#Converting html to html5 using BeautifulSoup`
@@ -51,4 +51,4 @@
 
 `#Representing other form of frequency visualization`
 `plt.bar(keys[0:10], values[0:10], color='green')`
-`plt.show()``
+`plt.show()`
