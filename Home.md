@@ -1,54 +1,54 @@
 # ICE1
-`import urllib.request
-from bs4 import BeautifulSoup
-import nltk
-nltk.download('stopwords')
-from nltk.corpus import stopwords
-import matplotlib.pyplot as plt
+``import urllib.request`
+`from bs4 import BeautifulSoup`
+`import nltk`
+`nltk.download('stopwords')`
+`from nltk.corpus import stopwords`
+`import matplotlib.pyplot as plt`
 
-#reading spaceex wikipedia page by using urllib
+`#reading spaceex wikipedia page by using urllib`
 
-response = urllib.request.urlopen('https://en.wikipedia.org/wiki/SpaceX')  
-html =  response.read()
+`response = urllib.request.urlopen('https://en.wikipedia.org/wiki/SpaceX')  `
+`html =  response.read()`
 
-#Converting html to html5 using BeautifulSoup
-soup = BeautifulSoup(html, "html5lib")
-text = soup.get_text(strip = True)
-tokens = [t for t in text.split()]
-clean_tokens = tokens[:]
+`#Converting html to html5 using BeautifulSoup`
+`soup = BeautifulSoup(html, "html5lib")`
+`text = soup.get_text(strip = True)`
+`tokens = [t for t in text.split()]`
+`clean_tokens = tokens[:]`
 
-#Obtaining high frequency words using NLP Frequency distribution
-frequency = nltk.FreqDist(tokens)
-keys =[]
-values = []
+`#Obtaining high frequency words using NLP Frequency distribution`
+`frequency = nltk.FreqDist(tokens)`
+`keys =[]`
+`values = []`
 
-for key,val in frequency.items():
-    # Obtaining values with word frequency greater than5
-    if val>5:
-        print(str(key) + ':' +str(val))
-        keys.append(key)
-        values.append(val)
-    else:
-        tokens.remove(key)
+`for key,val in frequency.items():`
+    `# Obtaining values with word frequency greater than5`
+    `if val>5:`
+        `print(str(key) + ':' +str(val))`
+        `keys.append(key)`
+        `values.append(val)`
+    `else:`
+        `tokens.remove(key)`
 
-#Graph with stopwords
-frequency.plot(20,cumulative= False)
+`#Graph with stopwords`
+`frequency.plot(20,cumulative= False)`
 
-#Ignoring stop words
-for token in tokens:
-    #Ignoring integers
-    if str(token).isdigit():
-        clean_tokens.remove(token)
-    #Ignoring Stopwords
-    if token in stopwords.words('english'):
-        clean_tokens.remove(token)
+`#Ignoring stop words`
+`for token in tokens:`
+    `#Ignoring integers`
+    `if str(token).isdigit():`
+        `clean_tokens.remove(token)`
+    `#Ignoring Stopwords`
+    `if token in stopwords.words('english'):`
+        `clean_tokens.remove(token)`
 
-#Calculating Frequency after removing stopwords
-final = nltk.FreqDist(clean_tokens)
+`#Calculating Frequency after removing stopwords`
+`final = nltk.FreqDist(clean_tokens)`
 
-#Plotting first 10 high distribution words
-final.plot(10,cumulative= False)
+`#Plotting first 10 high distribution words`
+`final.plot(10,cumulative= False)`
 
-#Representing other form of frequency visualization
-plt.bar(keys[0:10], values[0:10], color='green')
-plt.show()`
+`#Representing other form of frequency visualization`
+`plt.bar(keys[0:10], values[0:10], color='green')`
+`plt.show()``
