@@ -54,9 +54,9 @@
 `plt.bar(keys[0:10], values[0:10], color='green')`
 `plt.show()`
 
-https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/Without_Removing_StopWords.png
+![Before Removing stopwords](https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/Without_Removing_StopWords.png)
 
-https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/After_Removing_Stopwords.png
+![After removing stopwords](https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/After_Removing_Stopwords.png)
 
 ## Question & Answers:
 Team: Prathyusha Daroor,
