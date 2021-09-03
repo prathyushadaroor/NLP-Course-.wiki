@@ -70,6 +70,7 @@ Team: Prathyusha Daroor,
 
 Stopwords are common words in a language such as prepositions, articles, conjunctions. They are useful in a language to establish relationship between things. Examples of stop words are ‘I’, ‘that’, ‘of’, ‘and’, etc. 
 In Text Mining and Natural Language Processing, Stopwords are considered as words that are not much useful or does not gain much importance or convey little information in the context.
+
 Stop words are eliminated in NLP Frequency Distribution to improve accuracy of the context, as there are only few meaningful tokens which are meaningful which will be left when stop words are removed.
 For ex- Google search engine also removes stopwords to retrieve data from database efficiently and for fast retrieval.
 
