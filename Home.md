@@ -51,8 +51,4 @@ final.plot(10,cumulative= False)
 
 #Representing other form of frequency visualization
 plt.bar(keys[0:10], values[0:10], color='green')
-plt.show()
-
-
-
-`
+plt.show()`
