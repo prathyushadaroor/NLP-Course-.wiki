@@ -55,9 +55,9 @@
 `plt.show()`
 
 ## Question & Answers:
-Team: Prathyusha Daroor
-								Likita Chamakura
-							      Sowrab Sahini
+Team: Prathyusha Daroor,
+								Likita Chamakura,
+							      Sowrab Sahini,
 								       Naga Srija Guntupalli
 		
 1. Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.
