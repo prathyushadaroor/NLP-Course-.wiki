@@ -83,7 +83,7 @@ In the graph obtained by tokenizing the text, we have filtered words whose occur
 
 3. Can you provide different visualization for frequency distribution? If yes, please perform. If no, why
 
-Yes, we can provide different forms of visualization for frequency distribution such as histograms. 
+Yes, we can provide different forms of visualization for frequency distribution such as bar graphs, pie charts, histograms. 
 Representing frequency distribution in the form of histograms is given as below:
  ![Histogram Representation](https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/Other_Visulization.png)
 
