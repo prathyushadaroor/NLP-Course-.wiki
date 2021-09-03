@@ -54,10 +54,10 @@
 `plt.bar(keys[0:10], values[0:10], color='green')`
 `plt.show()`
 
-# Graph without removing stopwords
+### Graph without removing stopwords
 ![Before Removing stopwords](https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/Without_Removing_StopWords.png)
 
-# Graph after removing stopwords
+### Graph after removing stopwords
 ![After removing stopwords](https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/After_Removing_Stopwords.png)
 
 ## Question & Answers:
