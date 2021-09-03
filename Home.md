@@ -82,5 +82,5 @@ In the graph obtained by tokenizing the text, we have filtered words whose occur
 
 Yes, we can provide different forms of visualization for frequency distribution such as histograms. 
 Representing frequency distribution in the form of histograms is given as below:
- 
+ ![Histogram Representation](https://github.com/prathyushadaroor/NLP-Course-/blob/main/ice1-image/Other_Visulization.png)
 
